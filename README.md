@@ -24,8 +24,6 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 
 ### 🔧 What I Do
 
-### 🔧 What I Do
-
 - ☁️ Build, provision, and manage cloud infrastructure on **AWS** using services like **EC2, VPC, IAM, S3, Route 53, EKS, and ECR**
 - 🛠️ Automate infrastructure provisioning and configuration management using **Terraform** and **Ansible**
 - 🚀 Design and manage **CI/CD pipelines** using **Jenkins** and **GitHub Actions** to streamline application deployments
