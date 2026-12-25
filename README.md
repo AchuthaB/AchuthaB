@@ -12,11 +12,7 @@
 
 ---
 
-I'm a passionate DevOps / DevSecOps Engineer with knowledge of AWS, Linux, Bash Scripting, Git, Python, Ansible, Terraform, Jenkins, Docker, Kubernetes, Helm, and CI/CD.
-
-Familiar with monitoring and security tools including Prometheus, Grafana, SonarQube, Nexus Repository, Argo CD, and Veracode.
-
-Interested in cloud automation, infrastructure as code, container orchestration, CI/CD automation, and secure cloud deployments.
+I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experience** at Ximax Automation Private Limited, progressing from DevOps Engineer to DevSecOps Engineer. I specialize in building, automating, securing, and managing scalable cloud infrastructure on **AWS**, leveraging **Terraform, Ansible, Jenkins, Docker, Kubernetes, and CI/CD** to deliver reliable deployments, streamline operations, and strengthen cloud security.
 
 ---
 
