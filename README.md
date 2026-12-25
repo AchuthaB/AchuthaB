@@ -27,4 +27,14 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 ---
 [![](https://komarev.com/ghpvc/?username=AchuthaB&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+  <img src="https://github.com/Haripalepu/snake/blob/output/github-contribution-grid-snake.svg" alt="snake animation" />
+</div>
+
+---
+
+Thanks for visiting!
