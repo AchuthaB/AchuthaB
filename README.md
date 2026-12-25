@@ -55,7 +55,6 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 ---
 <!-- [![](https://komarev.com/ghpvc/?username=AchuthaB&icon=0&color=0)](https://visitcount.itsvg.in) -->
 
----
 
 <!-- ## 🐍 GitHub Contribution Snake
 
