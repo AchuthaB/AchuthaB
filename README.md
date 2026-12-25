@@ -53,15 +53,5 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AchuthaB&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-<!-- [![](https://komarev.com/ghpvc/?username=AchuthaB&icon=0&color=0)](https://visitcount.itsvg.in) -->
-
-
-<!-- ## 🐍 GitHub Contribution Snake
-
-<div align="center">
-  <img src="" alt="snake animation" />
-</div>
-
---- -->
 
 Thanks for visiting!
