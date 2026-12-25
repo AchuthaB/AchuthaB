@@ -36,6 +36,16 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 - 🔍 Implement secure service-to-service communication, network segmentation, structured logging, and request tracing
 - 📚 Create deployment documentation and troubleshooting guides to improve operational efficiency and reliability
 
+---
+
+### 💼 Career Snapshot
+- 🏢 **Ximax Automation Private Limited** – *DevSecOps Engineer (Promoted)*  
+  Managing AWS infrastructure, securing microservices deployments, and implementing automation, CI/CD, and monitoring practices.
+
+- 🏢 **Ximax Automation Private Limited** – *DevOps Engineer*  
+  Provisioning AWS infrastructure, managing Linux servers, deploying three-tier applications, and automating deployments.
+
+
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=AchuthaB&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
