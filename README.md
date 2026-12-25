@@ -44,6 +44,9 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana)
 ![ELK](https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elasticstack)
 
+### 🤖 AIOps & Intelligent Monitoring
+![AIOps](https://img.shields.io/badge/AIOps-6C63FF?style=for-the-badge&logo=googlecloud&logoColor=white)
+
 
 ### 🔧 What I Do
 
