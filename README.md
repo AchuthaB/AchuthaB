@@ -47,6 +47,10 @@ I'm a passionate **DevSecOps Engineer** with **2.5+ years of professional experi
 ### 🤖 AIOps & Intelligent Monitoring
 ![AIOps](https://img.shields.io/badge/AIOps-6C63FF?style=for-the-badge&logo=googlecloud&logoColor=white)
 
+### 🔐 Security & Code Quality
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![Veracode](https://img.shields.io/badge/Veracode-00AEEF?style=for-the-badge&logo=veracode&logoColor=white)
+
 
 ### 🔧 What I Do
 
