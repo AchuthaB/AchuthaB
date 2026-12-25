@@ -21,8 +21,7 @@ Interested in cloud automation, infrastructure as code, container orchestration,
 ---
 
 ### 🧰 Tech Stack
-# 💫 About Me:
-Ximax Automation Private Limited<br><br><br>
+
 
 
 ## 🌐 Socials:
